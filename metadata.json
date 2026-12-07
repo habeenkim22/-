@@ -1,0 +1,6 @@
+{
+  "name": "경험 기반 직무 탐색",
+  "description": "살림·육아 경험을 NCS 직무 강점으로 분석하고 어울리는 일과 교육·자격증·공고 계획을 안내하는 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
